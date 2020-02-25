@@ -23,18 +23,48 @@ This ICP included multiple tasks which are as follows.
 
 The files are present in the input folder as shown in the following screenshot.
 
-File Screenshots
+![](https://user-images.githubusercontent.com/44099157/75224101-7a1d1700-576d-11ea-9d55-dbb10824ca17.JPG)
 
 The code to read the files is given below.
 
-file_read screenshot
+![](https://user-images.githubusercontent.com/44099157/75224100-7a1d1700-576d-11ea-8339-810d1284dbb8.JPG)
 
 The code to calculate the TF is given below.
 
-calculate tf screenshot
+![](https://user-images.githubusercontent.com/44099157/75224096-7a1d1700-576d-11ea-9345-a57b99a910c6.JPG)
 
 The code to calculate the IDF is given below.
 
-calculate tf_idf screenshot
+![](https://user-images.githubusercontent.com/44099157/75224099-7a1d1700-576d-11ea-8107-98c2f26871ab.JPG)
 
+I have calculated the top 5 words. The result is as follows.
 
+![](https://user-images.githubusercontent.com/44099157/75224109-7b4e4400-576d-11ea-8f8d-ead9ada8806a.JPG)
+
+### **TF-IDF words for the lemmatized input**
+
+The code for the lemmatization is ass follows.
+
+![](https://user-images.githubusercontent.com/44099157/75224102-7ab5ad80-576d-11ea-9baf-db9b1ad8fec8.JPG)
+
+After lemmatization the sentences will become as follows.
+
+![](https://user-images.githubusercontent.com/44099157/75224105-7ab5ad80-576d-11ea-9762-cf51260a3dcc.JPG)
+
+The result of the final tf-idf with lemmatization is as follows.
+
+![](https://user-images.githubusercontent.com/44099157/75224093-79848080-576d-11ea-9642-25d99e9882a5.JPG)
+
+### **TF-IDF words for the n-gram based input**
+
+The code for calculating the n-gram is as follows. I am using the bi-grams that is why I am using the constant 2.
+
+![](https://user-images.githubusercontent.com/44099157/75224108-7ab5ad80-576d-11ea-944b-d1011d943551.JPG)
+
+The result of tokenization is given below.
+
+![](https://user-images.githubusercontent.com/44099157/75224107-7ab5ad80-576d-11ea-830f-163aa7175a35.JPG)
+
+The result of the final code is given as below.
+
+![](https://user-images.githubusercontent.com/44099157/75224095-79848080-576d-11ea-89c9-23b96448033c.JPG)
