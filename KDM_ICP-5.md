@@ -68,3 +68,42 @@ The result of tokenization is given below.
 The result of the final code is given as below.
 
 ![](https://user-images.githubusercontent.com/44099157/75224095-79848080-576d-11ea-89c9-23b96448033c.JPG)
+
+
+### **Try without NLP**
+
+In order to import the word2vec library use the following code.
+
+_**from pyspark.ml.feature import Word2Vec**_
+
+For fitting the word2vec use the following code.
+
+![](https://user-images.githubusercontent.com/44099157/75228541-d71ccb00-5775-11ea-8922-94b98fb14862.JPG)
+
+The result of fit can be shown as follows.
+
+![](https://user-images.githubusercontent.com/44099157/75228534-d5eb9e00-5775-11ea-8c14-2902a257d930.JPG)
+
+The final result of the synonyms is as follows.
+
+![](https://user-images.githubusercontent.com/44099157/75228537-d6843480-5775-11ea-93ac-657b21c29d8f.JPG)
+
+### **Try with Lemmatization**
+
+In all these tasks we are using the same code. In order to do the lemmatization we are using the lemmatize input sentences from the task 1-a and the using the code of word2vec fit to produce the result.
+
+![](https://user-images.githubusercontent.com/44099157/75228535-d5eb9e00-5775-11ea-9b66-a85d80aeb271.JPG)
+
+The final result of the synonyms are as follows.
+
+![](https://user-images.githubusercontent.com/44099157/75228539-d6843480-5775-11ea-8f78-f19af7201abd.JPG)
+
+### **Try with NGrams**
+
+For this we are using the ngram input from the task 1-c. We are also using the same word2vec fit code to produce the result for our bi grams. Following is the result of the fitting model.
+
+![](https://user-images.githubusercontent.com/44099157/75228536-d6843480-5775-11ea-9fdc-90daff37458b.JPG)
+
+The final result of the synonyms for ngram is as follows.
+
+![](https://user-images.githubusercontent.com/44099157/75228540-d6843480-5775-11ea-8561-e6ff699984a3.JPG)
