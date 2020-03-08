@@ -10,6 +10,8 @@ In this ICP we studied a technique to figure out the topics of the a given corpu
 
 In this technique we are reading a file (csv). Then we only select the necessary columns of which we want to find the topics. For example in the csv file containing the data of tweets we can pick the column of text tweets only. After that we can remove the stop words. We can also add some new stop words.
 
+![](https://user-images.githubusercontent.com/44099157/76171178-7074b580-6156-11ea-8e6f-fa8c65841b11.JPG)
+
 After this we can import the Gensim model. This model will be trained on the corups and we have to define some parameters through which we can change the results. The parameters are as follows.
 
 * **Number of passes (Number of epochs to train the model)**
